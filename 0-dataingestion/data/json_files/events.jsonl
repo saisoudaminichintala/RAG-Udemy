@@ -1,0 +1,5 @@
+{"userId": 1, "eventName": "Login", "timestamp": "2025-09-14T09:15:00Z"}
+{"userId": 1, "eventName": "Viewed Dashboard", "timestamp": "2025-09-14T09:20:00Z"}
+{"userId": 2, "eventName": "Password Reset", "timestamp": "2025-09-14T10:05:00Z"}
+{"userId": 2, "eventName": "Uploaded File", "timestamp": "2025-09-14T10:10:00Z"}
+{"userId": 2, "eventName": "Logout", "timestamp": "2025-09-14T10:15:00Z"}

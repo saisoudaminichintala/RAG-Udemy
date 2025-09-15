@@ -1,0 +1,47 @@
+{
+  "department": "Engineering",
+  "teams": [
+    {
+      "teamName": "Backend",
+      "members": [
+        {
+          "name": "Alice",
+          "skills": [
+            "Java",
+            "Spring Boot",
+            "Kafka"
+          ]
+        },
+        {
+          "name": "Bob",
+          "skills": [
+            "Python",
+            "Django",
+            "Postgres"
+          ]
+        }
+      ]
+    },
+    {
+      "teamName": "Frontend",
+      "members": [
+        {
+          "name": "Charlie",
+          "skills": [
+            "React",
+            "TypeScript",
+            "CSS"
+          ]
+        },
+        {
+          "name": "Diana",
+          "skills": [
+            "Vue.js",
+            "JavaScript",
+            "TailwindCSS"
+          ]
+        }
+      ]
+    }
+  ]
+}

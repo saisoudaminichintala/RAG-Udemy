@@ -1,0 +1,33 @@
+Machine Learning (ML) is a branch of Artificial Intelligence (AI) that enables computers to learn patterns from data and make predictions or decisions without being explicitly programmed. Instead of following a set of hard-coded rules, ML systems improve their performance as they are exposed to more data.
+
+Why Machine Learning?
+
+Traditional programming struggles with problems where rules are complex or unknown (e.g., speech recognition, fraud detection, image classification).
+
+ML allows systems to adapt automatically as new data arrives.
+
+It powers many everyday applications like Google Search, Netflix recommendations, self-driving cars, and voice assistants.
+
+Types of Machine Learning:
+
+Supervised Learning – The model learns from labeled data (input → output).
+
+Example: Predicting house prices based on features like size, location, and number of rooms.
+
+Unsupervised Learning – The model finds hidden patterns in unlabeled data.
+
+Example: Customer segmentation in marketing.
+
+Reinforcement Learning – The model learns by interacting with an environment and receiving feedback (rewards/penalties).
+
+Example: Training robots or game-playing AI.
+
+Common Algorithms:
+
+Linear Regression – Predicting continuous values.
+
+Decision Trees & Random Forests – Classification and regression.
+
+K-Means Clustering – Grouping similar data points.
+
+Neural Networks & Deep Learning – Handling complex tasks like image and speech recognition.
