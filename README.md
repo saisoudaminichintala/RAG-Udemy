@@ -14,7 +14,7 @@ A comprehensive learning resource for mastering advanced Retrieval-Augmented Gen
 
 ## 🎯 Overview
 
-This course provides hands-on learning materials for implementing and understanding RAG systems. Each module contains Jupyter notebooks with explanations, code examples, and practical implementations of various RAG components.
+This repository provides hands-on learning materials for implementing and understanding RAG systems. Each module contains Jupyter notebooks with explanations, code examples, and practical implementations of various RAG components.
 
 ### What is RAG?
 
