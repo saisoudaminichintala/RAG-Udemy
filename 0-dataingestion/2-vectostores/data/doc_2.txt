@@ -1,0 +1,10 @@
+ Natural Languagae Processing
+
+    Natural Language Processing (NLP) is a subfield of Artificial Intelligence (AI) that enables computers to understand, interpret, and generate human language.
+    It bridges the gap between human communication and computer understanding 
+    — allowing machines to read text, hear speech, interpret sentiment, and even respond conversationally.
+    Understand the meaning (semantics) of words and sentences
+    Capture context (who said what, when, and how)
+    Perform tasks like translation, summarization, question answering, or sentiment detection
+
+    

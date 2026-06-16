@@ -1,0 +1,13 @@
+   Deep Learning and Neural Networks
+
+    Deep Learning (DL) is a specialized subfield of Machine Learning that uses multi-layered neural networks to model complex patterns in data.
+    Unlike traditional ML, where features often need to be hand-engineered, 
+    deep learning automatically learns hierarchical representations from raw data (like pixels, audio, or text).
+
+    A Neural Network is a computational model inspired by the structure and function of the human brain. It consists of interconnected nodes called neurons, arranged in layers:
+
+    Input Layer: Receives raw data (features).
+    Hidden Layers: Perform intermediate transformations.
+    Output Layer: Produces the final prediction.
+    Each neuron computes a weighted sum of its inputs and applies a non-linear activation function (like ReLU or Sigmoid) to introduce non-linearity — allowing the network to learn complex decision boundaries.
+    

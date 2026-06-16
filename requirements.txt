@@ -15,3 +15,13 @@ pandas
 openpyxl
 msoffcrypto-tool
 jq
+matplotlib
+## Embedding
+langchain-huggingface
+sentence-transformers
+astrapy
+langchain-astradb
+langchain-pinecone
+langchain-experimental
+rank_bm25
+wikipedia

@@ -1,0 +1,5 @@
+LangGraph is a framework designed to build stateful, multi-step AI workflows using graph-based execution.
+It lets developers define nodes, edges, and transitions, making complex agent behavior easier to orchestrate and debug.
+LangGraph is especially useful for building conversational agents, RAG pipelines, and tools that require memory and reasoning over multiple steps.
+New York is known for its fast-paced lifestyle, skyscrapers, and vibrant cultural diversity.
+Tokyo blends advanced technology with deep-rooted traditions, offering a unique mix of modernity and history.
