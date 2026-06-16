@@ -1,7 +1,7 @@
 [project]
-name = "codespaces-blank"
-version = "0.1.0"
-description = "Add your description here"
+name = "Advanced-RAG-Techniques"
+version = "1.0.0"
+description = "Comprehensive learning resource for advanced Retrieval-Augmented Generation (RAG) techniques"
 readme = "README.md"
 authors = [
     { name = "saisoudaminichintala", email = "96446392+saisoudaminichintala@users.noreply.github.com" }
@@ -38,7 +38,7 @@ dependencies = [
 ]
 
 [project.scripts]
-codespaces-blank = "codespaces_blank:main"
+advanced-rag = "codespaces_blank:main"
 
 [build-system]
 requires = ["uv_build>=0.8.13,<0.9.0"]
@@ -46,5 +46,5 @@ build-backend = "uv_build"
 
 [tool.uv.workspace]
 members = [
-    "Rag-Udemy",
+    "Advanced-RAG-Techniques",
 ]

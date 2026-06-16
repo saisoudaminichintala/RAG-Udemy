@@ -1,6 +1,6 @@
-# RAG (Retrieval-Augmented Generation) Learning Course
+# Advanced RAG Techniques
 
-A comprehensive educational repository for learning Retrieval-Augmented Generation (RAG) techniques, including data ingestion, vector embeddings, vector stores, advanced chunking strategies, hybrid search, and query enhancement methods.
+A comprehensive learning resource for mastering advanced Retrieval-Augmented Generation (RAG) techniques, including data ingestion, vector embeddings, vector stores, advanced chunking strategies, hybrid search, and query enhancement methods.
 
 ## 📋 Table of Contents
 
@@ -30,7 +30,7 @@ Retrieval-Augmented Generation (RAG) is a technique that combines information re
 ## 📁 Project Structure
 
 ```
-RAG-Udemy/
+Advanced-RAG-Techniques/
 ├── 0-dataingestion/                    # Core data ingestion modules
 │   ├── 1-dataingestion.ipynb           # Introduction to data ingestion
 │   ├── 2-dataparsingpdf.ipynb          # PDF parsing techniques
@@ -101,8 +101,8 @@ RAG-Udemy/
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/saisoudaminichintala/RAG-Udemy.git
-   cd RAG-Udemy
+   git clone https://github.com/saisoudaminichintala/Advanced-RAG-Techniques.git
+   cd Advanced-RAG-Techniques
    ```
 
 2. **Create a virtual environment** (recommended):
@@ -244,7 +244,7 @@ results = vectorstore.similarity_search("Your query here", k=3)
 Edit `pyproject.toml` to manage project settings and dependencies:
 ```toml
 [project]
-name = "RAG-Udemy"
+name = "Advanced-RAG-Techniques"
 version = "1.0.0"
 ```
 
