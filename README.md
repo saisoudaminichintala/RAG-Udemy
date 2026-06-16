@@ -31,7 +31,7 @@ Retrieval-Augmented Generation (RAG) is a technique that combines information re
 
 ```
 RAG-Udemy/
-├── 0-dataingestion/                    # Core data processing modules
+├── 0-dataingestion/                    # Core data ingestion modules
 │   ├── 1-dataingestion.ipynb           # Introduction to data ingestion
 │   ├── 2-dataparsingpdf.ipynb          # PDF parsing techniques
 │   ├── 3-dataparsingdoc.ipynb          # Word document parsing
@@ -39,44 +39,44 @@ RAG-Udemy/
 │   ├── 5-jsonparsing.ipynb             # JSON and JSONL parsing
 │   ├── 6-databaseparsing.ipynb         # Database query and parsing
 │   │
-│   ├── 1-vectorEmbedingsAndDatabases/  # Embedding generation
-│   │   ├── embedings.ipynb             # Basic embedding concepts
-│   │   └── openAIembeddings.ipynb      # OpenAI embedding integration
-│   │
-│   ├── 2-vectostores/                  # Vector storage solutions
-│   │   ├── 1-chromadb.ipynb            # ChromaDB implementation
-│   │   ├── 2-fiass.ipynb               # FAISS vector store
-│   │   ├── 3-othervectostores.ipynb    # Additional vector store options
-│   │   ├── 4-datastaxdb.ipynb          # DataStax Astra DB
-│   │   ├── 5-pinecone.ipynb            # Pinecone cloud service
-│   │   ├── chroma_db/                  # ChromaDB stored data
-│   │   ├── faiss_index/                # FAISS index files
-│   │   └── data/                       # Sample documents for testing
-│   │
-│   ├── 3-advacnedchunking/             # Advanced text chunking methods
-│   │   ├── 1-semanticchunking.ipynb    # Semantic-aware chunking
-│   │   └── langgraph_intro.txt         # LangGraph introduction
-│   │
-│   ├── 4-hybridSearchStrategies/       # Hybrid search implementation
-│   │   ├── 1-denseSparse.ipynb         # Dense + Sparse retrieval
-│   │   ├── 2-reranking.ipynb           # Reranking strategies
-│   │   ├── 3-mmr.ipynb                 # Maximal Marginal Relevance
-│   │   ├── langchain_rag_dataset.txt   # RAG dataset documentation
-│   │   └── langchain_sample.txt        # Sample implementations
-│   │
-│   ├── 5-queryEnhancement/             # Query optimization techniques
-│   │   ├── 1-queryexpansion.ipynb      # Query expansion methods
-│   │   ├── 2-querydecomposition.ipynb  # Breaking down complex queries
-│   │   ├── 3-HyDE.ipynb                # Hypothetical Document Embeddings
-│   │   ├── output/                     # Generated output and results
-│   │   └── langchain_crew_dataset.txt  # Crew AI dataset info
-│   │
 │   └── data/                           # Raw data files for examples
 │       ├── databases/                  # Database samples
 │       ├── json_files/                 # JSON/JSONL samples
 │       ├── pdf/                        # PDF files
 │       ├── structured_files/           # CSV, Excel files
 │       └── text_files/                 # Plain text documents
+│
+├── 1-vectorEmbedingsAndDatabases/      # Embedding generation
+│   ├── embedings.ipynb                 # Basic embedding concepts
+│   └── openAIembeddings.ipynb          # OpenAI embedding integration
+│
+├── 2-vectostores/                      # Vector storage solutions
+│   ├── 1-chromadb.ipynb                # ChromaDB implementation
+│   ├── 2-fiass.ipynb                   # FAISS vector store
+│   ├── 3-othervectostores.ipynb        # Additional vector store options
+│   ├── 4-datastaxdb.ipynb              # DataStax Astra DB
+│   ├── 5-pinecone.ipynb                # Pinecone cloud service
+│   ├── chroma_db/                      # ChromaDB stored data
+│   ├── faiss_index/                    # FAISS index files
+│   └── data/                           # Sample documents for testing
+│
+├── 3-advacnedchunking/                 # Advanced text chunking methods
+│   ├── 1-semanticchunking.ipynb        # Semantic-aware chunking
+│   └── langgraph_itro.txt              # LangGraph introduction
+│
+├── 4-hybridSearchStrategies/           # Hybrid search implementation
+│   ├── 1-denseSparse.ipynb             # Dense + Sparse retrieval
+│   ├── 2-reranking.ipynb               # Reranking strategies
+│   ├── 3-mmr.ipynb                     # Maximal Marginal Relevance
+│   ├── langchain_rag_dataset.txt       # RAG dataset documentation
+│   └── langchain_sample.txt            # Sample implementations
+│
+├── 5-queryEnhancement/                 # Query optimization techniques
+│   ├── 1-queryexpansion.ipynb          # Query expansion methods
+│   ├── 2-querydecomposition.ipynb      # Breaking down complex queries
+│   ├── 3-HyDE.ipynb                    # Hypothetical Document Embeddings
+│   ├── output/                         # Generated output and results
+│   └── langchain_crew_dataset.txt      # Crew AI dataset info
 │
 ├── src/                                # Source code modules
 │   └── codespaces_blank/
